@@ -1,0 +1,18 @@
+Depois de ter criado a conta na plataforma e instalado o Git na sua máquina, você já pode hospedar o seu primeiro projeto no GitHub.com. Para isso:
+
+1. Abra o terminal de comando do seu sistema operacional;
+2. Dentro da pasta do projeto, digite: git init
+3. O comando acima irá criar toda a estrutura básica do repositório;
+4. Para adicionar todos os arquivos alterados à fila de atualizações do repositório, execute o comando: git add .
+Antes de sincronizar as alterações, configure seu usuário do GitHub com os comandos:
+    git config --global user.name "seu nome"
+    git config --global "email no GitHub"
+5. Confirme as alterações com o comando: git commit -m "mensagem"
+no qual “mensagem” geralmente é um resumo das alterações.
+6. Adicione o remote, ou seja, o link para o servidor do seu projeto no GitHub:
+git remote add origin usuário no GitHub>/<nome do repositório>.git
+7. Por fim, envie as alterações com o comando:
+git push remote origin
+8. Se tudo deu certo, será exibido uma mensagem confirmando o envio. Você também pode checar na página do repositório do projeto no GitHub.com.
+
+Existem vários outros recursos importantes para conhecer e utilizar no GitHub, como branchs, que são versões paralelas do seu código que facilitam a criação de novas funcionalidades ou correções de bugs sem prejudicar o código-fonte original, e pull requests, que são “chamados” à comunidade para correção ou implementação de novos recursos em projetos.
